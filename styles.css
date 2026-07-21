@@ -1,1 +1,182 @@
 /*  your css code here. If applicable */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Helvetica, Arial, sans-serif;
+  background-color: #f0f2f5;
+  min-height: 100vh;
+}
+
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  max-width: 1000px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+/* Left intro section */
+.intro {
+  max-width: 500px;
+  flex: 1 1 400px;
+}
+
+.logo {
+  color: #1877f2;
+  font-size: 64px;
+  font-weight: 700;
+  letter-spacing: -1.5px;
+  margin-bottom: 16px;
+}
+
+.tagline {
+  font-size: 28px;
+  line-height: 1.35;
+  color: #1c1e21;
+  font-weight: 400;
+}
+
+/* Right login box */
+.login-box {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  width: 396px;
+  flex: 0 0 396px;
+}
+
+#loginForm {
+  display: flex;
+  flex-direction: column;
+}
+
+#loginForm input {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 17px;
+  border: 1px solid #dddfe2;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  outline: none;
+}
+
+#loginForm input:focus {
+  border-color: #1877f2;
+  box-shadow: 0 0 0 2px rgba(24, 119, 242, 0.2);
+}
+
+.error-message {
+  display: block;
+  color: #dc3545;
+  font-size: 13px;
+  margin-top: -8px;
+  margin-bottom: 8px;
+  min-height: 0;
+}
+
+.error-message:empty {
+  display: none;
+}
+
+.btn-login {
+  background-color: #1877f2;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 16px;
+  cursor: pointer;
+  margin-top: 4px;
+  margin-bottom: 16px;
+  transition: background-color 0.15s ease;
+}
+
+.btn-login:hover {
+  background-color: #166fe5;
+}
+
+.btn-login:active {
+  background-color: #1461cc;
+}
+
+.forgot-link {
+  display: block;
+  text-align: center;
+  color: #1877f2;
+  font-size: 14px;
+  text-decoration: none;
+  margin-bottom: 20px;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #dadde1;
+  margin-bottom: 20px;
+}
+
+.btn-create-account {
+  display: block;
+  width: fit-content;
+  margin: 0 auto;
+  background-color: #42b72a;
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 700;
+  border: none;
+  border-radius: 6px;
+  padding: 14px 16px;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-create-account:hover {
+  background-color: #36a420;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .content {
+    justify-content: center;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .intro {
+    text-align: center;
+  }
+
+  .logo {
+    font-size: 48px;
+  }
+
+  .tagline {
+    font-size: 22px;
+  }
+
+  .login-box {
+    width: 100%;
+    max-width: 396px;
+  }
+}
